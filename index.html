@@ -1,0 +1,88 @@
+<!Doctype html>
+<html>
+<html lang="en"/>
+   <head>
+      <title> Aldrin Jorel Djeukem T. </title>
+	  <meta charset="utf-8"/>
+	  <meta name="viewport" content="width=device-width, initialscale=1.0"/>
+      <meta http-equiv="X-UA-Compatible" content="ie=edge"/>
+	  <style>
+	    body {
+		    background-color:#e6e6fa;
+			font-family:Arial;
+			line-height:1.5;
+			}
+        #dateHeure {
+            position: fixed;
+            top: 10px;
+            right: 20px;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            color: #333;
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 5px 10px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
+        }
+		h1 {
+		    color:green;
+		}
+		button {
+		    background-color:silver;
+			color:blue;
+			border-radius: 10px;
+		}
+		a {
+            text-decoration: none;
+        }
+        nav {
+            background-color: lime;
+            text-align: center;
+        }
+    </style>
+	</head>
+    <body>
+	    <div id="dateHeure"></div>
+        <script>
+            function majDateHeure() {
+                const maintenant = new Date();
+                const optionsDate = { day: '2-digit', month: '2-digit', year: 'numeric' };
+                const optionsHeure = { hour: '2-digit', minute: '2-digit', second: '2-digit' };
+                const dateStr = maintenant.toLocaleDateString('fr-FR', optionsDate);
+                const heureStr = maintenant.toLocaleTimeString('fr-FR', optionsHeure);
+                document.getElementById('dateHeure').textContent = `${dateStr} ${heureStr}`;
+            }
+            majDateHeure();
+            setInterval(majDateHeure, 1000);
+        </script><br/><br/>
+	    <div style="text-align: center; margin: auto;">
+		<h1>Aldrin Jorel Djeukem Temomo<br/><strong>SPÉCIALISTE DES PROCÉDÉS & PROGRAMMEUR-ANALYSTE</strong></h1></div>
+		<button style="float:right; margin:20px;font-size: 18px; padding: 10px 20px;"><a href="parcours.html"><strong>Mon parcours</strong></a></button><br/>
+		<h2>À propos de moi</h2>
+		    <p>Avec presque 10 ans d'expérience dans le domaine des procédés chimiques, je suis un également passionné dans le 
+			domaine des nouvelles technologies d'où mon intérêt pour la programmation informatique. J'ai également développé durant 
+			mon parcours, une capacité d'apprentissage rapide et d'adaptation ce qui me permet de relever chaque défis auquelle
+			je fais face.</p>
+			<p>Aussi, je suis constamment à la recherche de nouvelles façons d'améliorer mes compétences et de rester à la pointe des 
+			avancées technologiques.</p>
+		<h2>Mon expertise</h2>
+            <p>Ma passion pour la programmation m'a amené à développer mes compétences dans les domaines tels que:</p>
+			 <ul style="color:#00008b">
+                <li>L'utilisation de suites bureautiques,</li>
+                <li>La logique de programmation, création d'algorithme (pseudocode),</li>
+                <li>La traduction d'algorithmes en utilisant un langage de programmation (Visual Basic, Java, C#, Python, JavaScript),</li>
+				<li>L'utilisation des logiciels tels que Apache NetBeans, Android Studio, Visual Studio,</li>
+                <li>La création de sites Web (HTML, CSS, JavaScript, PHP, node.js),</li>
+                <li>La création de bases de données (SQL, MySQL).</li>
+            </ul>
+			<nav>
+                <ul style="margin: 0;padding: 0;list-style-type: none">
+                    <li><a href="https://ca.linkedin.com/in/t-aldrin-jorel-djeukem-623ba212b">Linkedin</a></li>
+                    <li><a href="mailto:aldrin_jorel@yahoo.com">Mail</a></li>
+                </ul>
+            </nav><br/>
+	    <footer>
+            <p style="text-align: center; margin: auto;"><sup>©</sup> 2026 Aldrin Jorel. Tous droits réservés.</p>
+        </footer>
+    </body>
+</html>	
